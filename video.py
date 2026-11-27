@@ -20,7 +20,11 @@ time.sleep(2)
 
 driver.get("https://youtu.be/jNQXAC9IVRw?feature=shared") #replace with your video url
 
-time.sleep(5)
+time.sleep(4)
+
+from selenium.webdriver.common.action_chains import ActionChains; ActionChains(driver).send_keys("k").perform() #pause 
+
+time.sleep(2)
 
 driver.execute_script("window.scrollTo(0, 600);")
 
