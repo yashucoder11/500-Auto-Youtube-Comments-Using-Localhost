@@ -1,4 +1,4 @@
-from selenium import webdriver
+from selenium import webdriver #10 gmails must login
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import WebDriverWait
@@ -22,7 +22,11 @@ driver.get("https://youtube.com/shorts/USc22MHu9cU?feature=share") #replace with
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+from selenium.webdriver.common.action_chains import ActionChains; ActionChains(driver).send_keys("k").perform() #pause 
+
+time.sleep(3)
+
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #comment box click
 
 time.sleep(2)
 
@@ -64,7 +68,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
                              
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2)
 
@@ -106,7 +110,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2)
 
@@ -148,7 +152,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2)
 
@@ -190,7 +194,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2) 
 
@@ -232,7 +236,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2) 
 
@@ -274,7 +278,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2)
 
@@ -316,7 +320,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2)
 
@@ -358,7 +362,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2)
 
@@ -400,7 +404,7 @@ driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-
 
 time.sleep(3)
 
-driver.find_element_by_css_selector('#comments-button > ytd-button-renderer > yt-button-shape > label > button > yt-touch-feedback-shape > div > div.yt-spec-touch-feedback-shape__fill').click() #click on youtube short cmt box
+driver.execute_script("document.querySelector('#experiment-overlay > ytd-reel-player-overlay-renderer-cow > yt-reel-player-overlay-view-model > div.ytReelPlayerOverlayViewModelActionsContainer > reel-action-bar-view-model > button-view-model:nth-child(2) > label > button > yt-light-shape').closest('button').click()") #click on youtube short cmt box
 
 time.sleep(2)  
 
