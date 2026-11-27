@@ -1,4 +1,4 @@
-from selenium import webdriver
+from selenium import webdriver #10 gmails must login
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import WebDriverWait
@@ -20,11 +20,7 @@ time.sleep(2)
 
 driver.get("https://youtu.be/jNQXAC9IVRw?feature=shared") #replace with your video url
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(1)
+time.sleep(5)
 
 driver.execute_script("window.scrollTo(0, 600);")
 
@@ -66,11 +62,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[2]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
                              
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -112,11 +104,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[3]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -158,11 +146,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[4]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -204,11 +188,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[5]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -250,11 +230,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[6]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -296,11 +272,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[7]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -342,11 +314,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[8]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -388,11 +356,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[9]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -434,11 +398,7 @@ time.sleep(3)
 
 driver.find_element_by_xpath('/html/body/ytd-app/ytd-popup-container/tp-yt-iron-dropdown/div/ytd-multi-page-menu-renderer/div[4]/ytd-multi-page-menu-renderer/div[3]/div[1]/ytd-account-section-list-renderer[10]/div[2]/ytd-account-item-section-renderer/div[2]/ytd-account-item-renderer[1]/tp-yt-paper-icon-item/div').click() #click on acc
 
-time.sleep(7)
-
-driver.find_element_by_css_selector('#movie_player > div.ytp-chrome-bottom > div.ytp-chrome-controls > div.ytp-left-controls > button').click() #pause the video
-
-time.sleep(2)
+time.sleep(3)
 
 driver.execute_script("window.scrollTo(0, 600);")    
 
@@ -467,6 +427,5 @@ while True:
     except Exception as e:
         print("An error occurred:", e)
         break                
-
 
 
